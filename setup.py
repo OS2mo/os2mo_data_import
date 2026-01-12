@@ -22,7 +22,6 @@ setup(
     install_requires=[
         "aiohttp",
         "anytree",
-        "certifi",
         "chardet",
         "click",
         "freezegun",
