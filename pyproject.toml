@@ -10,7 +10,6 @@ keywords = ["os2mo", "dipex"]
 packages = [
     { include = "os2mo_data_import" },
     { include = "os2mo_helpers" },
-    { include = "mox_helpers" },
 ]
 [tool.poetry.dependencies]
 python = "^3.11"
