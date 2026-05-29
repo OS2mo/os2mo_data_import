@@ -14,7 +14,6 @@ setup(
     packages=[
         "os2mo_data_import",
         "os2mo_helpers",
-        "mox_helpers",
         "kle",
     ],
     package_data={},
